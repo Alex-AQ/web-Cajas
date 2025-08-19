@@ -1,0 +1,48 @@
+*{
+    padding: 0px; margin: 0px; border: 0px;
+}
+.caja1{
+    background-color: rgb(197, 113, 113);
+    padding: 10px;
+    margin: 10px;
+}
+.caja2{
+    background-color: rgb(40, 42, 146);
+    padding: 75px;
+}
+.caja3{
+    background-color: rgb(140, 190, 140);
+    padding: 10px;
+    margin: 10px;
+}
+.caja1-1{
+    background-color: rgb(214, 175, 163);
+}
+.hijo{
+    background-color: cornflowerblue;
+    padding: 65pxx;
+}
+.nieto{
+    background-color: rgb(136, 230, 230);
+    padding: 55px;
+}
+.bisnieto{
+    background-color: rgb(185, 126, 180);
+    padding: 45px;
+}
+.abuelo{
+    background-color: rgb(81, 79, 134);
+    padding: 35px;
+}
+.bisnieto{
+    background-color: rgb(65, 104, 60);
+    padding: 25px;
+}
+.madre{
+    background-color: rgb(184, 27, 74);
+    padding: 15px;
+}.cheche{
+    background-color: rgb(170, 168, 64);
+    padding: 5px;
+}
+
